@@ -12,6 +12,7 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0056-merge-intervals](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0056-merge-intervals) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0704-binary-search](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0704-binary-search) |
@@ -45,6 +46,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0056-merge-intervals) |
 | [0147-insertion-sort-list](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0147-insertion-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0912-sort-an-array](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0912-sort-an-array) |
@@ -108,4 +110,8 @@
 |  |
 | ------- |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
