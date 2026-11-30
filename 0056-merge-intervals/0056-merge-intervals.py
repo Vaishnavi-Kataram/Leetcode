@@ -16,4 +16,3 @@ class Solution(object):
                 output.append([start, end])
 
         return output
-
