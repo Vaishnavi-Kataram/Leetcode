@@ -13,6 +13,7 @@
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0056-merge-intervals](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0056-merge-intervals) |
+| [0057-insert-interval](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0057-insert-interval) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0228-summary-ranges](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0228-summary-ranges) |
