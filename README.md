@@ -88,6 +88,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0076-minimum-window-substring) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0219-contains-duplicate-ii](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0219-contains-duplicate-ii) |
 ## Tree
@@ -103,11 +104,13 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0076-minimum-window-substring](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0076-minimum-window-substring) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0076-minimum-window-substring) |
 | [0219-contains-duplicate-ii](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0219-contains-duplicate-ii) |
 ## Dynamic Programming
 |  |
