@@ -33,6 +33,7 @@
 ## Math
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0258-add-digits) |
 | [0633-sum-of-square-numbers](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0932-beautiful-array](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0932-beautiful-array) |
 ## Two Pointers
@@ -131,4 +132,12 @@
 | [0182-duplicate-emails](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0183-customers-who-never-order) |
 | [0196-delete-duplicate-emails](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0196-delete-duplicate-emails) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
