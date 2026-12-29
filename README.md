@@ -33,6 +33,7 @@
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0258-add-digits) |
 | [0633-sum-of-square-numbers](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0932-beautiful-array](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0932-beautiful-array) |
@@ -140,4 +141,12 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0258-add-digits) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
