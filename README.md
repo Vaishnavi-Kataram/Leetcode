@@ -38,6 +38,7 @@
 | [0342-power-of-four](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0342-power-of-four) |
 | [0633-sum-of-square-numbers](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0932-beautiful-array](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0932-beautiful-array) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -138,6 +139,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0258-add-digits) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Number Theory
 |  |
 | ------- |
@@ -147,9 +149,11 @@
 | ------- |
 | [0231-power-of-two](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0342-power-of-four) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Recursion
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0342-power-of-four) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 <!---LeetCode Topics End-->
