@@ -14,6 +14,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0056-merge-intervals](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0057-insert-interval) |
+| [0074-search-a-2d-matrix](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0219-contains-duplicate-ii) |
@@ -27,6 +28,7 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0074-search-a-2d-matrix](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0633-sum-of-square-numbers](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -156,4 +158,8 @@
 | [0231-power-of-two](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0342-power-of-four) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+## Matrix
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/Vaishnavi-Kataram/Leetcode/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
